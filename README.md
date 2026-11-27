@@ -15,5 +15,5 @@
 **Vídeos de Apresentação**
 
 🎤 2DSM - [Vídeo](https://youtu.be/m0SsXBgQeJE)\
-🎤 4DSM - [Pitch final](https://youtu.be/sdwi5KKcc78)\
+🎤 4DSM - [Vídeo](https://youtu.be/sdwi5KKcc78)\
 🎤 6DSM - A produzir
