@@ -15,5 +15,5 @@
 **Vídeos de Apresentação**
 
 🎤 2DSM - [Vídeo](https://youtu.be/m0SsXBgQeJE)\
-🎤 4DSM - [Vídeo antes da ABP](https://youtu.be/a5kAFY9l2_M) · Pitch após a ABP: a produzir\
+🎤 4DSM - [Pitch final](https://youtu.be/sdwi5KKcc78) · [Vídeo antes da ABP](https://youtu.be/a5kAFY9l2_M)\
 🎤 6DSM - A produzir
